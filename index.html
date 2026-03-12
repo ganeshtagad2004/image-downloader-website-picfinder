@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PicFinder | Premium Image Search Engine</title>
+
+<meta name="description" content="PicFinder helps you instantly search and download high quality images from Pexels and Unsplash. Fast, simple and powerful image search.">
+
+<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+<!-- Google Font -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+
+<script src="https://kit.fontawesome.com/00806627b9.js" crossorigin="anonymous"></script>
+
+<!-- Main CSS -->
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Main JS -->
+
+<script src="auth.js" defer></script>
+<script src="app.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- LIGHTBOX MODAL -->
+
+<div class="light-box">
+
+<div class="wrapper">
+
+<section>
+
+<div class="photographer">
+<i class="fa-solid fa-camera"></i>
+<span class="photographer-name"></span>
+</div>
+
+<div class="buttons">
+<i class="fa-solid fa-download download-btn"></i>
+<i class="fa-solid fa-xmark close-btn"></i>
+</div>
+
+</section>
+
+<div class="preview-img">
+<div class="img">
+<img src="" alt="Preview Image">
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- MAIN APPLICATION -->
+
+<div class="app-container">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="navbar-container">
+        <div class="logo">
+            <i class="fa-solid fa-image"></i>
+            <span>PicFinder</span>
+        </div>
+        <div class="nav-right">
+            <span class="user-greeting" id="username"></span>
+            <button class="logout-btn" id="logoutBtn">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Logout
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Discover Premium<br><span class="gradient-text">High Quality Images</span></h1>
+        <p>Search and download stunning images from Pexels & Unsplash instantly</p>
+        
+        <!-- SEARCH BOX -->
+        <div class="search-container">
+            <div class="input-box">
+                <div class="apis">
+                    <select id="api">
+                        <option value="pexels" selected>Pexels</option>
+                        <option value="splash">Unsplash</option>
+                    </select>
+                </div>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search images..."
+                    autocomplete="off"
+                />
+                <i class="fa-solid fa-magnifying-glass searchBtn"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES SECTION -->
+<section class="categories-section">
+    <div class="section-header">
+        <h2>Search Any Type of Image</h2>
+        <p>Explore our curated collections</p>
+    </div>
+    <div class="categories-grid">
+        <div class="category-card" onclick="searchCategory('nature')">
+            <div class="category-icon"><i class="fa-solid fa-tree"></i></div>
+            <h3>Nature</h3>
+        </div>
+        <div class="category-card" onclick="searchCategory('animals')">
+            <div class="category-icon"><i class="fa-solid fa-paw"></i></div>
+            <h3>Animals</h3>
+        </div>
+        <div class="category-card" onclick="searchCategory('technology')">
+            <div class="category-icon"><i class="fa-solid fa-laptop"></i></div>
+            <h3>Technology</h3>
+        </div>
+        <div class="category-card" onclick="searchCategory('food')">
+            <div class="category-icon"><i class="fa-solid fa-utensils"></i></div>
+            <h3>Food</h3>
+        </div>
+        <div class="category-card" onclick="searchCategory('travel')">
+            <div class="category-icon"><i class="fa-solid fa-map"></i></div>
+            <h3>Travel</h3>
+        </div>
+        <div class="category-card" onclick="searchCategory('wallpapers')">
+            <div class="category-icon"><i class="fa-solid fa-image"></i></div>
+            <h3>Wallpapers</h3>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery">
+    <div class="gallery-header">
+        <h2>Explore Images</h2>
+        <div id="emptyMessage" class="empty-message" style="display: none;">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>Please enter a search term to find images</p>
+        </div>
+    </div>
+    <ul class="images"></ul>
+    <button id="btn" class="load-more-btn">Load More Images</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 PicFinder. All rights reserved.</p>
+        <p>Powered by <a href="https://www.pexels.com" target="_blank">Pexels</a> & <a href="https://unsplash.com" target="_blank">Unsplash</a></p>
+    </div>
+</footer>
+
+</div>
+
+</body>
+
+</html>

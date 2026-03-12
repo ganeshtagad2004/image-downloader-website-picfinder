@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PicFinder | Premium Image Search Engine</title>
+    <meta name="description" content="Search and download high-quality images instantly from Pexels and Unsplash. Fast, simple, and powerful image search engine.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/00806627b9.js" crossorigin="anonymous"></script>
+
+    <!-- Landing CSS -->
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="landing-navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fa-solid fa-image"></i>
+                <span>PicFinder</span>
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-login-btn" onclick="navigateTo('login.html')">
+                    Login
+                </button>
+                <button class="nav-signup-btn" onclick="navigateTo('signup.html')">
+                    Sign Up
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">PicFinder</h1>
+            <p class="hero-subtitle">Search and download stunning high-quality images instantly from Pexels & Unsplash</p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="navigateTo('login.html')">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    Login
+                </button>
+                <button class="btn btn-secondary" onclick="navigateTo('signup.html')">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Sign Up Free
+                </button>
+            </div>
+
+            <!-- Search Preview -->
+            <div class="search-preview">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Try searching: nature, technology, food..." disabled>
+                </div>
+                <p class="preview-hint">Login to start searching high-quality images</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="section-header">
+            <h2>Why Choose PicFinder?</h2>
+            <p>Everything you need for perfect images</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3>Fast Image Search</h3>
+                <p>Get results in milliseconds with our powerful search engine powered by advanced APIs</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-images"></i>
+                </div>
+                <h3>Millions of Images</h3>
+                <p>Access millions of stunning, high-quality images from trusted sources</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-download"></i>
+                </div>
+                <h3>Download Instantly</h3>
+                <p>Download images in the highest resolution available with a single click</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-link"></i>
+                </div>
+                <h3>Trusted Sources</h3>
+                <p>Images from Pexels and Unsplash - the most popular image platforms</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories">
+        <div class="section-header">
+            <h2>Explore By Category</h2>
+            <p>Start with any of these popular categories</p>
+        </div>
+
+        <div class="categories-grid">
+            <div class="category-item">
+                <div class="category-icon">
+                    <i class="fa-solid fa-tree"></i>
+                </div>
+                <h3>Nature</h3>
+            </div>
+
+            <div class="category-item">
+                <div class="category-icon">
+                    <i class="fa-solid fa-paw"></i>
+                </div>
+                <h3>Animals</h3>
+            </div>
+
+            <div class="category-item">
+                <div class="category-icon">
+                    <i class="fa-solid fa-laptop"></i>
+                </div>
+                <h3>Technology</h3>
+            </div>
+
+            <div class="category-item">
+                <div class="category-icon">
+                    <i class="fa-solid fa-image"></i>
+                </div>
+                <h3>Wallpapers</h3>
+            </div>
+
+            <div class="category-item">
+                <div class="category-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <h3>Food</h3>
+            </div>
+
+            <div class="category-item">
+                <div class="category-icon">
+                    <i class="fa-solid fa-map"></i>
+                </div>
+                <h3>Travel</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Ready to explore amazing images?</h2>
+            <p>Join thousands of users searching for the perfect image</p>
+            <button class="btn btn-primary btn-large" onclick="navigateTo('signup.html')">
+                Get Started Now
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 PicFinder. All rights reserved.</p>
+            <p>Powered by Pexels & Unsplash APIs</p>
+        </div>
+    </footer>
+
+    <!-- Landing JS -->
+    <script src="landing.js"></script>
+</body>
+</html>

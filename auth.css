@@ -1,0 +1,119 @@
+﻿/* Auth page styles (login/signup) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1a0b2e,#3b0f45,#5e1b3c);
+    color:#fff;
+    overflow:hidden;
+}
+
+/* glass card */
+.auth-card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    border-radius:16px;
+    padding:40px 30px;
+    width:90%;
+    max-width:400px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+    animation:cardFade 0.8s ease;
+}
+
+@keyframes cardFade{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.auth-card h2{
+    text-align:center;
+    margin-bottom:24px;
+    font-weight:600;
+    font-size:28px;
+    background:linear-gradient(90deg,#ff4b2b,#ff416c);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.auth-card .input-group{
+    margin-bottom:18px;
+    position:relative;
+}
+
+.auth-card .input-group label{
+    display:block;
+    margin-bottom:6px;
+    font-size:14px;
+}
+
+.auth-card .input-group input{
+    width:100%;
+    padding:10px 38px 10px 12px;
+    border:none;
+    border-radius:8px;
+    background:rgba(255,255,255,0.2);
+    color:#fff;
+    font-size:16px;
+}
+
+.auth-card .input-group i{
+    position:absolute;
+    top:50%;
+    right:12px;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#fff;
+}
+
+.auth-card .error{
+    color:#ff6b6b;
+    font-size:13px;
+    margin-top:4px;
+}
+
+.auth-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(90deg,#ff4b2b,#ff416c);
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.auth-card button:hover{
+    opacity:0.9;
+}
+
+.auth-card .toggle-link{
+    text-align:center;
+    margin-top:16px;
+    font-size:14px;
+}
+
+.auth-card .toggle-link a{
+    color:#ff416c;
+}
+
+/* responsive */
+@media(max-width:480px){
+    .auth-card{
+        padding:30px 20px;
+    }
+    .auth-card h2{
+        font-size:24px;
+    }
+}
